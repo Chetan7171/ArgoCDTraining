@@ -380,3 +380,25 @@ argo logs deploy-nginxkjb58 -n argo
 ls
 cd k8
 ls
+cd training/
+ls
+cd ..
+cd snap
+ls
+ls -ltr
+cd
+ls -ltr
+git init
+git add .
+git commit -m "first commit"
+git remote add origin git@github.com:Chetan7171/ArgoCDTraining.git
+ssh-keygen -t rsa
+cat /root/.ssh/id_rsa.pub
+git push -u origin main
+git branch
+git branch -M main
+git push -u origin main
+ssh -T git@github.com
+git push -u origin main
+clear
+git push -u origin main
